@@ -163,4 +163,4 @@ No. Pylon-Monitor is an independent product, not affiliated with or endorsed by 
 - Anything else: [write to us](https://pylon-monitor.com/contact), a person answers.
 - Documentation and examples: [CC BY 4.0](LICENSE). The firmware and the hardware design are not part of this repository.
 
-Last updated: <!--date-->2026-12-25<!--/date-->
+Last updated: <!--date-->2026-12-26<!--/date-->

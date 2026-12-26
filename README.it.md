@@ -163,4 +163,4 @@ No. Pylon-Monitor è un prodotto indipendente, non affiliato a Pylontech né app
 - Per tutto il resto: [scriveteci](https://pylon-monitor.com/it/contact), risponde una persona.
 - Documentazione ed esempi: [CC BY 4.0](LICENSE). Il firmware e il progetto del dispositivo non fanno parte di questo repository.
 
-Aggiornato il <!--date-->2026-12-25<!--/date-->
+Aggiornato il <!--date-->2026-12-26<!--/date-->
