@@ -1,15 +1,36 @@
 {
-  "_comment": "Illustrative excerpt of GET /api.json on a Pylon-Monitor device. Confirmed field paths: summary.soc, summary.voltage, summary.current, summary.power, summary.state, health.soh, net.rssi. The real response includes additional sections (per-cell voltages, per-battery breakdown for chained systems, temperatures, MQTT status) - see the live response on your own device's dashboard or https://pylon-monitor.com/tour for annotated screenshots.",
+  "system": "pylon-monitor",
+  "battery_link": true,
   "summary": {
-    "soc": 87,
-    "voltage": 52.3,
-    "current": -4.1,
-    "power": -214,
-    "state": "discharging"
+    "soc": 94,
+    "voltage": 48.62,
+    "current": -7.2,
+    "power": -350.1,
+    "state": "Discharging",
+    "units": 2
   },
   "health": {
-    "soh": 98
+    "soh": 96,
+    "cycles": 486,
+    "charge_cnt": 782,
+    "discharge_cnt": 0
   },
+  "temps": {
+    "battery": 23.4,
+    "mosfet": 28.1,
+    "low": 22.0,
+    "high": 24.6
+  },
+  "cells": {
+    "count": 30,
+    "min": 3238,
+    "max": 3250,
+    "delta": 12
+  },
+  "unitsDetail": [
+    { "voltage": 48.61, "current": -3.6, "power": -175.0, "soc": 94, "soh": 97, "cycles": 480, "state": "Discharging", "model": "US3000C", "cell_min_mv": 3238, "cell_max_mv": 3247, "cell_delta_mv": 9 },
+    { "voltage": 48.62, "current": -3.6, "power": -175.1, "soc": 94, "soh": 95, "cycles": 492, "state": "Discharging", "model": "US3000C", "cell_min_mv": 3240, "cell_max_mv": 3250, "cell_delta_mv": 10 }
+  ],
   "net": {
     "rssi": -52
   }

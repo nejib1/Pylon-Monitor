@@ -1,0 +1,12 @@
+// openHAB: needs the HTTP binding and the JSONPath transformation add-ons.
+// Replace DEVICE-IP and ACCESS-KEY (on the device: Settings > Access key).
+Thing http:url:pylonmonitor "Pylon-Monitor" [ baseURL="http://DEVICE-IP/api.json?key=ACCESS-KEY", refresh=30 ] {
+    Channels:
+        Type number : soc     "Charge"         [ stateTransformation="JSONPATH:$.summary.soc",     mode="READONLY" ]
+        Type number : voltage "Voltage"        [ stateTransformation="JSONPATH:$.summary.voltage", mode="READONLY" ]
+        Type number : current "Current"        [ stateTransformation="JSONPATH:$.summary.current", mode="READONLY" ]
+        Type number : power   "Power"          [ stateTransformation="JSONPATH:$.summary.power",   mode="READONLY" ]
+        Type string : state   "State"          [ stateTransformation="JSONPATH:$.summary.state",   mode="READONLY" ]
+        Type number : soh     "Health"         [ stateTransformation="JSONPATH:$.health.soh",      mode="READONLY" ]
+        Type number : delta   "Cell imbalance" [ stateTransformation="JSONPATH:$.cells.delta",     mode="READONLY" ]
+}

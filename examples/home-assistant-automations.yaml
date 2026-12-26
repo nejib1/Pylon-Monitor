@@ -1,0 +1,50 @@
+# Home Assistant: four automations for the Pylon-Monitor sensors (MQTT).
+# Paste the list into automations.yaml, or one block at a time (without the
+# leading "- ") in Settings > Automations > Create > Edit in YAML.
+# Replace notify.notify with your phone, and the switch with your own.
+
+- alias: "Pylontech: battery low"
+  triggers:
+    - trigger: numeric_state
+      entity_id: sensor.pylon_monitor_battery_soc
+      below: 20
+  actions:
+    - action: notify.notify
+      data:
+        message: "Pylontech battery at {{ states('sensor.pylon_monitor_battery_soc') }} %"
+
+- alias: "Pylontech: cells drifting apart"
+  triggers:
+    - trigger: numeric_state
+      entity_id: sensor.pylon_monitor_cell_imbalance
+      above: 50
+      for: "00:30:00"
+  actions:
+    - action: notify.notify
+      data:
+        message: "Cell imbalance: {{ states('sensor.pylon_monitor_cell_imbalance') }} mV"
+
+- alias: "Pylontech: no news from the device"
+  triggers:
+    - trigger: state
+      entity_id: sensor.pylon_monitor_battery_soc
+      to: "unavailable"
+      for: "00:10:00"
+  actions:
+    - action: notify.notify
+      data:
+        message: "Pylon-Monitor has been offline for 10 minutes"
+
+- alias: "Pylontech: battery full, heat the water"
+  triggers:
+    - trigger: numeric_state
+      entity_id: sensor.pylon_monitor_battery_soc
+      above: 96
+  conditions:
+    - condition: numeric_state
+      entity_id: sensor.pylon_monitor_battery_power
+      above: 0
+  actions:
+    - action: switch.turn_on
+      target:
+        entity_id: switch.water_heater

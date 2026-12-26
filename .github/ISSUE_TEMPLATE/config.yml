@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question about the device or an order
+    url: https://pylon-monitor.com/contact
+    about: Write to us, in your language. A person answers.
+  - name: Already answered?
+    url: https://pylon-monitor.com/customer-questions
+    about: Real questions from owners, with our answers.

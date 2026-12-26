@@ -1,38 +1,61 @@
-# Home Assistant REST integration for Pylon-Monitor (Pylontech battery monitoring)
-# No MQTT broker required - Home Assistant polls the device's built-in JSON API directly.
-# The device's own Settings page generates this block for you with your current IP
-# pre-filled; this is the generic form. Replace <DEVICE-IP> below.
+# Home Assistant: Pylon-Monitor without an MQTT broker (REST).
+# Already running Mosquitto? Use MQTT instead, you will not need this file.
 #
-# Note: if you already use MQTT auto-discovery (recommended, 10 sensors, zero YAML),
-# do not also add this REST block for the same values - you'll get duplicate entities.
+# Replace DEVICE-IP and ACCESS-KEY (on the device: Settings > Access key).
+# The Settings page of your device writes this same block with both filled in,
+# plus one health + cycles pair for every battery it found.
+#
+# Paste into configuration.yaml, then restart Home Assistant.
 
 rest:
-  - resource: "http://<DEVICE-IP>/api.json"
+  - resource: "http://DEVICE-IP/api.json?key=ACCESS-KEY"
     scan_interval: 30
     sensor:
       - name: "Pylontech SOC"
+        unique_id: pylontech_soc
         value_template: "{{ value_json.summary.soc }}"
         unit_of_measurement: "%"
         device_class: battery
-
+        state_class: measurement
       - name: "Pylontech SOH"
+        unique_id: pylontech_soh
         value_template: "{{ value_json.health.soh }}"
         unit_of_measurement: "%"
-
+        state_class: measurement
       - name: "Pylontech Voltage"
+        unique_id: pylontech_voltage
         value_template: "{{ value_json.summary.voltage }}"
         unit_of_measurement: "V"
         device_class: voltage
-
+        state_class: measurement
       - name: "Pylontech Current"
+        unique_id: pylontech_current
         value_template: "{{ value_json.summary.current }}"
         unit_of_measurement: "A"
         device_class: current
-
+        state_class: measurement
       - name: "Pylontech Power"
+        unique_id: pylontech_power
         value_template: "{{ value_json.summary.power }}"
         unit_of_measurement: "W"
         device_class: power
-
+        state_class: measurement
       - name: "Pylontech State"
+        unique_id: pylontech_state
         value_template: "{{ value_json.summary.state }}"
+      - name: "Pylontech Cell imbalance"
+        unique_id: pylontech_cell_imbalance
+        value_template: "{{ value_json.cells.delta }}"
+        unit_of_measurement: "mV"
+        state_class: measurement
+
+      # Two batteries or more: one pair per battery, counting from 0.
+      - name: "Pylontech Battery 1 SOH"
+        unique_id: pylontech_battery1_soh
+        value_template: "{{ value_json.unitsDetail[0].soh }}"
+        unit_of_measurement: "%"
+        state_class: measurement
+      - name: "Pylontech Battery 1 cycles"
+        unique_id: pylontech_battery1_cycles
+        value_template: "{{ value_json.unitsDetail[0].cycles }}"
+        state_class: measurement

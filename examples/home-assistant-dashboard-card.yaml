@@ -1,0 +1,45 @@
+# Home Assistant: a ready-made card for the Pylon-Monitor sensors (MQTT).
+# Edit dashboard > Add card > Manual, then paste.
+# "Entity not available"? Your sensor has another name: pick it in the card editor.
+
+type: vertical-stack
+cards:
+  - type: gauge
+    entity: sensor.pylon_monitor_battery_soc
+    name: Pylontech
+    min: 0
+    max: 100
+    needle: true
+    severity:
+      green: 40
+      yellow: 20
+      red: 0
+  - type: glance
+    columns: 4
+    entities:
+      - entity: sensor.pylon_monitor_battery_power
+        name: Power
+      - entity: sensor.pylon_monitor_battery_voltage
+        name: Voltage
+      - entity: sensor.pylon_monitor_battery_current
+        name: Current
+      - entity: sensor.pylon_monitor_battery_temp
+        name: Temperature
+  - type: entities
+    entities:
+      - entity: sensor.pylon_monitor_battery_state
+        name: State
+      - entity: sensor.pylon_monitor_battery_soh
+        name: Health
+      - entity: sensor.pylon_monitor_cell_imbalance
+        name: Cell imbalance
+      - entity: sensor.pylon_monitor_charge_cycles
+        name: Cycles
+      - entity: sensor.pylon_monitor_battery_count
+        name: Batteries
+  - type: history-graph
+    title: Last 24 hours
+    hours_to_show: 24
+    entities:
+      - entity: sensor.pylon_monitor_battery_soc
+        name: Charge

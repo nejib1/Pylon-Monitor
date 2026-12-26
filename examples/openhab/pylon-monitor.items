@@ -1,0 +1,7 @@
+Number Pylontech_SOC     "Charge [%d %%]"          { channel="http:url:pylonmonitor:soc" }
+Number Pylontech_Voltage "Voltage [%.2f V]"        { channel="http:url:pylonmonitor:voltage" }
+Number Pylontech_Current "Current [%.2f A]"        { channel="http:url:pylonmonitor:current" }
+Number Pylontech_Power   "Power [%.0f W]"          { channel="http:url:pylonmonitor:power" }
+String Pylontech_State   "State [%s]"              { channel="http:url:pylonmonitor:state" }
+Number Pylontech_SOH     "Health [%d %%]"          { channel="http:url:pylonmonitor:soh" }
+Number Pylontech_Delta   "Cell imbalance [%d mV]"  { channel="http:url:pylonmonitor:delta" }

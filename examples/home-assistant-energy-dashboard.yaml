@@ -1,0 +1,38 @@
+# Home Assistant: kWh in and kWh out for the Energy dashboard.
+# Pylon-Monitor gives the power in W: positive = charging, negative = discharging.
+# These helpers split it in two and add it up over time.
+#
+# Paste into configuration.yaml and restart, then add the two "energy" sensors
+# in Settings > Dashboards > Energy > Battery storage.
+# With the REST option, replace the source with sensor.pylontech_power.
+
+template:
+  - sensor:
+      - name: "Battery charge power"
+        unique_id: pylontech_charge_power
+        unit_of_measurement: "W"
+        device_class: power
+        state_class: measurement
+        state: "{{ [states('sensor.pylon_monitor_battery_power') | float(0), 0] | max }}"
+      - name: "Battery discharge power"
+        unique_id: pylontech_discharge_power
+        unit_of_measurement: "W"
+        device_class: power
+        state_class: measurement
+        state: "{{ [0 - (states('sensor.pylon_monitor_battery_power') | float(0)), 0] | max }}"
+
+sensor:
+  - platform: integration
+    source: sensor.battery_charge_power
+    name: "Battery energy in"
+    unique_id: pylontech_energy_in
+    unit_prefix: k
+    round: 2
+    method: left
+  - platform: integration
+    source: sensor.battery_discharge_power
+    name: "Battery energy out"
+    unique_id: pylontech_energy_out
+    unit_prefix: k
+    round: 2
+    method: left

@@ -1,0 +1,30 @@
+name: Problem with an example or the documentation
+description: Something in this repository does not work or is unclear.
+body:
+  - type: markdown
+    attributes:
+      value: "**Remove your access key and your passwords before posting.** This page is public."
+  - type: input
+    id: file
+    attributes:
+      label: Which file or page?
+      placeholder: examples/home-assistant-rest-sensor.yaml
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: What you did, what you expected, what you got.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      placeholder: Home Assistant 2026.12, Node-RED 4…
+  - type: input
+    id: model
+    attributes:
+      label: Pylon-Monitor model and firmware
+      placeholder: V3 Premium, v1.3.0
