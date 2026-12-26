@@ -18,7 +18,7 @@ This repository holds the documentation and the ready-to-use examples.
 - **Alarms on your phone** for low charge or high temperature
 - **Up to 16 batteries** on one device, mixed models included
 
-<p align="center"><img src="assets/screen-en.webp" alt="The animated screen of the V3 Premium and V2: charge, power, time left, each battery" width="320"></p>
+<p align="center"><img src="assets/screen-en.webp" alt="The animated screen of the V3 Premium: charge, power, time left, each battery (the V2 starts with everything on one still screen)" width="320"></p>
 
 <img src="assets/batteries-en.jpg" alt="Online dashboard: three batteries side by side with charge, voltage, temperature, health and cells" width="100%">
 
@@ -116,10 +116,10 @@ Free for life, installed from the device’s own *Update firmware* page. Your se
 
 | Model | Current version |
 |---|---|
-| V3 Premium (black, with screen) | <!--fw:gen3-->**v1.3.0**<!--/fw--> |
-| V3 Lite (black, no screen) | <!--fw:gen3-lite-->**v1.3.0**<!--/fw--> |
-| V2 (white, with screen) | <!--fw:gen2-->**v3.7.0**<!--/fw--> |
-| V2 Lite (white, no screen) | <!--fw:lite-->**v1.3.5**<!--/fw--> |
+| V3 Premium (black, with screen) | <!--fw:gen3-->**v1.3.1**<!--/fw--> |
+| V3 Lite (black, no screen) | <!--fw:gen3-lite-->**v1.3.1**<!--/fw--> |
+| V2 (white, with screen) | <!--fw:gen2-->**v3.7.1**<!--/fw--> |
+| V2 Lite (white, no screen) | <!--fw:lite-->**v1.3.6**<!--/fw--> |
 | First generation (white, with screen, shipped before 5 September 2026) | <!--fw:gen1-->**v3.1.4**<!--/fw--> |
 
 > [!WARNING]

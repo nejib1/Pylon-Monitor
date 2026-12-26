@@ -18,7 +18,7 @@ Deze repository bevat de documentatie (in het Engels) en kant-en-klare voorbeeld
 - **Alarmen op uw telefoon** bij lage lading of hoge temperatuur
 - **Tot 16 accu’s** op één apparaat, ook gemengde modellen
 
-<p align="center"><img src="assets/screen-nl.webp" alt="Het geanimeerde scherm van de V3 Premium en V2: laadstand, vermogen, resterende tijd, elke accu" width="320"></p>
+<p align="center"><img src="assets/screen-nl.webp" alt="Het geanimeerde scherm van de V3 Premium: laadstand, vermogen, resterende tijd, elke accu (de V2 start met alles op één stilstaand scherm)" width="320"></p>
 
 <img src="assets/batteries-nl.jpg" alt="Online dashboard: drie accu’s naast elkaar met laadstand, spanning, temperatuur, gezondheid en cellen" width="100%">
 
@@ -116,10 +116,10 @@ Levenslang gratis, te installeren via de pagina *Firmware-update* van het appara
 
 | Model | Huidige versie |
 |---|---|
-| V3 Premium (zwart, met scherm) | <!--fw:gen3-->**v1.3.0**<!--/fw--> |
-| V3 Lite (zwart, zonder scherm) | <!--fw:gen3-lite-->**v1.3.0**<!--/fw--> |
-| V2 (wit, met scherm) | <!--fw:gen2-->**v3.7.0**<!--/fw--> |
-| V2 Lite (wit, zonder scherm) | <!--fw:lite-->**v1.3.5**<!--/fw--> |
+| V3 Premium (zwart, met scherm) | <!--fw:gen3-->**v1.3.1**<!--/fw--> |
+| V3 Lite (zwart, zonder scherm) | <!--fw:gen3-lite-->**v1.3.1**<!--/fw--> |
+| V2 (wit, met scherm) | <!--fw:gen2-->**v3.7.1**<!--/fw--> |
+| V2 Lite (wit, zonder scherm) | <!--fw:lite-->**v1.3.6**<!--/fw--> |
 | Eerste generatie (wit, met scherm, verzonden vóór 5 september 2026) | <!--fw:gen1-->**v3.1.4**<!--/fw--> |
 
 > [!WARNING]

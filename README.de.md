@@ -18,7 +18,7 @@ Dieses Repository enthält die Dokumentation (auf Englisch) und fertige Beispiel
 - **Alarme aufs Handy** bei niedrigem Ladestand oder hoher Temperatur
 - **Bis zu 16 Batterien** an einem Gerät, auch gemischte Modelle
 
-<p align="center"><img src="assets/screen-de.webp" alt="Das animierte Display von V3 Premium und V2: Ladestand, Leistung, Restzeit, jede Batterie" width="320"></p>
+<p align="center"><img src="assets/screen-de.webp" alt="Das animierte Display des V3 Premium: Ladestand, Leistung, Restzeit, jede Batterie (das V2 startet mit allem auf einem ruhigen Bildschirm)" width="320"></p>
 
 <img src="assets/batteries-de.jpg" alt="Online-Dashboard: drei Batterien nebeneinander mit Ladestand, Spannung, Temperatur, Gesundheit und Zellen" width="100%">
 
@@ -116,10 +116,10 @@ Kostenlos auf Lebenszeit, installiert über die Seite *Firmware-Update* des Ger�
 
 | Modell | Aktuelle Version |
 |---|---|
-| V3 Premium (schwarz, mit Display) | <!--fw:gen3-->**v1.3.0**<!--/fw--> |
-| V3 Lite (schwarz, ohne Display) | <!--fw:gen3-lite-->**v1.3.0**<!--/fw--> |
-| V2 (weiß, mit Display) | <!--fw:gen2-->**v3.7.0**<!--/fw--> |
-| V2 Lite (weiß, ohne Display) | <!--fw:lite-->**v1.3.5**<!--/fw--> |
+| V3 Premium (schwarz, mit Display) | <!--fw:gen3-->**v1.3.1**<!--/fw--> |
+| V3 Lite (schwarz, ohne Display) | <!--fw:gen3-lite-->**v1.3.1**<!--/fw--> |
+| V2 (weiß, mit Display) | <!--fw:gen2-->**v3.7.1**<!--/fw--> |
+| V2 Lite (weiß, ohne Display) | <!--fw:lite-->**v1.3.6**<!--/fw--> |
 | Erste Generation (weiß, mit Display, vor dem 5. September 2026 versandt) | <!--fw:gen1-->**v3.1.4**<!--/fw--> |
 
 > [!WARNING]
