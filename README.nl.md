@@ -163,4 +163,4 @@ Nee. Pylon-Monitor is een onafhankelijk product, niet verbonden met of goedgekeu
 - Voor al het andere: [schrijf ons](https://pylon-monitor.com/nl/contact), een mens antwoordt.
 - Documentatie en voorbeelden: [CC BY 4.0](LICENSE). De firmware en het hardware-ontwerp horen niet bij deze repository.
 
-Bijgewerkt op <!--date-->2026-12-26<!--/date-->
+Bijgewerkt op <!--date-->2026-12-29<!--/date-->
