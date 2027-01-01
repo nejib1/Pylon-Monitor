@@ -120,7 +120,7 @@ Gratis de por vida, se instala desde la página *Actualizar firmware* del aparat
 | V3 Lite (negro, sin pantalla) | <!--fw:gen3-lite-->**v1.3.1**<!--/fw--> |
 | V2 (blanco, con pantalla) | <!--fw:gen2-->**v3.7.1**<!--/fw--> |
 | V2 Lite (blanco, sin pantalla) | <!--fw:lite-->**v1.3.6**<!--/fw--> |
-| Primera generación (blanco, con pantalla, enviado antes del 5 de septiembre de 2026) | <!--fw:gen1-->**v3.1.4**<!--/fw--> |
+| Primera generación (blanco, con pantalla, enviado antes del 5 de septiembre de 2026) | <!--fw:gen1-->**v3.2.0**<!--/fw--> |
 
 > [!WARNING]
 > **Cada modelo tiene su propio archivo. No instale nunca el de otro modelo:** puede dañar el aparato. El enlace de su página *Actualizar firmware* abre siempre el correcto.
@@ -163,4 +163,4 @@ No. Pylon-Monitor es un producto independiente, ni afiliado a Pylontech ni avala
 - Para todo lo demás: [escríbanos](https://pylon-monitor.com/es/contact), responde una persona.
 - Documentación y ejemplos: [CC BY 4.0](LICENSE). El firmware y el diseño del aparato no forman parte de este repositorio.
 
-Actualizado el <!--date-->2026-12-31<!--/date-->
+Actualizado el <!--date-->2027-01-01<!--/date-->

@@ -120,7 +120,7 @@ Free for life, installed from the device’s own *Update firmware* page. Your se
 | V3 Lite (black, no screen) | <!--fw:gen3-lite-->**v1.3.1**<!--/fw--> |
 | V2 (white, with screen) | <!--fw:gen2-->**v3.7.1**<!--/fw--> |
 | V2 Lite (white, no screen) | <!--fw:lite-->**v1.3.6**<!--/fw--> |
-| First generation (white, with screen, shipped before 5 September 2026) | <!--fw:gen1-->**v3.1.4**<!--/fw--> |
+| First generation (white, with screen, shipped before 5 September 2026) | <!--fw:gen1-->**v3.2.0**<!--/fw--> |
 
 > [!WARNING]
 > **Each model has its own file. Never install the file of another model:** it can damage the device. The link on your *Update firmware* page always opens the right one.

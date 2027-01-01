@@ -120,7 +120,7 @@ Gratuit à vie, à installer depuis la page *Mise à jour* du boîtier. Vos rég
 | V3 Lite (noir, sans écran) | <!--fw:gen3-lite-->**v1.3.1**<!--/fw--> |
 | V2 (blanc, avec écran) | <!--fw:gen2-->**v3.7.1**<!--/fw--> |
 | V2 Lite (blanc, sans écran) | <!--fw:lite-->**v1.3.6**<!--/fw--> |
-| Première génération (blanc, avec écran, expédié avant le 5 septembre 2026) | <!--fw:gen1-->**v3.1.4**<!--/fw--> |
+| Première génération (blanc, avec écran, expédié avant le 5 septembre 2026) | <!--fw:gen1-->**v3.2.0**<!--/fw--> |
 
 > [!WARNING]
 > **Chaque modèle a son propre fichier. N’installez jamais celui d’un autre modèle :** il peut abîmer le boîtier. Le lien de votre page *Mise à jour* ouvre toujours le bon.

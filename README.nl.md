@@ -120,7 +120,7 @@ Levenslang gratis, te installeren via de pagina *Firmware-update* van het appara
 | V3 Lite (zwart, zonder scherm) | <!--fw:gen3-lite-->**v1.3.1**<!--/fw--> |
 | V2 (wit, met scherm) | <!--fw:gen2-->**v3.7.1**<!--/fw--> |
 | V2 Lite (wit, zonder scherm) | <!--fw:lite-->**v1.3.6**<!--/fw--> |
-| Eerste generatie (wit, met scherm, verzonden vóór 5 september 2026) | <!--fw:gen1-->**v3.1.4**<!--/fw--> |
+| Eerste generatie (wit, met scherm, verzonden vóór 5 september 2026) | <!--fw:gen1-->**v3.2.0**<!--/fw--> |
 
 > [!WARNING]
 > **Elk model heeft zijn eigen bestand. Installeer nooit het bestand van een ander model:** dat kan het apparaat beschadigen. De link op uw pagina *Firmware-update* opent altijd het juiste.

@@ -120,7 +120,7 @@ Kostenlos auf Lebenszeit, installiert über die Seite *Firmware-Update* des Ger�
 | V3 Lite (schwarz, ohne Display) | <!--fw:gen3-lite-->**v1.3.1**<!--/fw--> |
 | V2 (weiß, mit Display) | <!--fw:gen2-->**v3.7.1**<!--/fw--> |
 | V2 Lite (weiß, ohne Display) | <!--fw:lite-->**v1.3.6**<!--/fw--> |
-| Erste Generation (weiß, mit Display, vor dem 5. September 2026 versandt) | <!--fw:gen1-->**v3.1.4**<!--/fw--> |
+| Erste Generation (weiß, mit Display, vor dem 5. September 2026 versandt) | <!--fw:gen1-->**v3.2.0**<!--/fw--> |
 
 > [!WARNING]
 > **Jedes Modell hat seine eigene Datei. Installieren Sie nie die Datei eines anderen Modells:** Sie kann das Gerät beschädigen. Der Link auf Ihrer Seite *Firmware-Update* öffnet immer die richtige.

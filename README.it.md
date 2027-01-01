@@ -120,7 +120,7 @@ Gratuito a vita, si installa dalla pagina *Aggiorna firmware* del dispositivo. L
 | V3 Lite (nero, senza schermo) | <!--fw:gen3-lite-->**v1.3.1**<!--/fw--> |
 | V2 (bianco, con schermo) | <!--fw:gen2-->**v3.7.1**<!--/fw--> |
 | V2 Lite (bianco, senza schermo) | <!--fw:lite-->**v1.3.6**<!--/fw--> |
-| Prima generazione (bianco, con schermo, spedito prima del 5 settembre 2026) | <!--fw:gen1-->**v3.1.4**<!--/fw--> |
+| Prima generazione (bianco, con schermo, spedito prima del 5 settembre 2026) | <!--fw:gen1-->**v3.2.0**<!--/fw--> |
 
 > [!WARNING]
 > **Ogni modello ha il proprio file. Non installare mai quello di un altro modello:** può danneggiare il dispositivo. Il link nella pagina *Aggiorna firmware* apre sempre quello giusto.
